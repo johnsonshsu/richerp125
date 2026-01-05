@@ -1,0 +1,8 @@
+Save Format v3.0(19990112)
+@begin Unchecked
+@end;
+@begin Targets
+ 0 "slclient.pbt";
+@end;
+DefaultTarget "slclient.pbt";
+DefaultRemoteTarget "slclient.pbt";

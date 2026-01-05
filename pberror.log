@@ -1,0 +1,20 @@
+
+----------------------------------------------------------------
+
+ 出錯時間 : 2015/02/16 09:45:25
+ 錯誤代碼 : 36
+ 錯誤信息 : Name not found accessing external object property p_background at line 6 in function of_setbacpicturevisible of object u_dw.
+ 窗口/菜單: u_dw
+ 出錯控件 : u_dw
+ 出錯事件 : of_setbacpicturevisible
+ 出錯行數 : 6
+
+----------------------------------------------------------------
+
+ 出錯時間 : 2015/05/07 04:06:11
+ 錯誤代碼 : 36
+ 錯誤信息 : Name not found accessing external object property p_background at line 6 in function of_setbacpicturevisible of object u_dw.
+ 窗口/菜單: u_dw
+ 出錯控件 : u_dw
+ 出錯事件 : of_setbacpicturevisible
+ 出錯行數 : 6
